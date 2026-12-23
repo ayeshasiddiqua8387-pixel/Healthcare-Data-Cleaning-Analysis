@@ -38,7 +38,7 @@ P20120,49.0,Female,2025-12-13,2025-12-16,General Medicine,Hypertension,Telmisart
 P21833,22.0,Female,2025-08-23,2025-08-25,General Medicine,Gastroenteritis,ORS,0.0,2,Private insurance,Transferred,False,False,False
 P20362,31.0,Female,2025-02-28,2025-03-01,General Medicine,Anaemia,Folic acid,5.0,1,Private insurance,Discharged,False,False,False
 P20619,43.0,Male,2025-04-24,2025-04-26,General Medicine,Type 2 diabetes,Metformin,1000.0,2,Self-pay,Discharged,False,False,False
-P20944,49.0,Female,2025-02-22,2025-02-25,Pulmonology,Community-acquired pneumonia,Ceftriaxone,1000.0,3,Self-pay,Discharged,False,False,False
+P20944,49.0,Female,2025-02-22,2025-02-25,Pulmonology,Pneumonia,Ceftriaxone,1000.0,3,Self-pay,Discharged,False,False,False
 P20115,58.0,Female,2025-01-28,2025-01-31,General Medicine,Hypertension,Amlodipine,5.0,3,Self-pay,Discharged,False,False,False
 P21449,39.0,Male,2025-12-22,2025-12-27,Pulmonology,Pneumonia,Ceftriaxone,1000.0,5,Private insurance,Discharged,False,False,False
 P21271,38.0,Female,2025-01-14,2025-01-19,General Medicine,Typhoid,Ceftriaxone,1000.0,5,Private insurance,Discharged,False,False,False
@@ -230,7 +230,7 @@ P20007,65.0,Female,2025-01-27,2025-01-29,General Medicine,Hypertension,Amlodipin
 P21180,61.0,Male,2025-07-30,2025-08-06,Cardiology,Coronary artery disease,Aspirin,75.0,7,Government scheme,Discharged,False,False,False
 P20791,53.0,Female,2025-05-15,2025-05-16,Orthopaedics,Fracture,Paracetamol,650.0,1,Self-pay,Discharged,False,False,False
 P21127,57.0,Male,2025-03-26,2025-03-27,General Medicine,Hypertension,Telmisartan,80.0,1,Private insurance,Discharged,False,False,False
-P21666,65.0,Male,2025-10-10,2025-10-12,Pulmonology,Community-acquired pneumonia,Ceftriaxone,1000.0,2,Government scheme,Discharged,False,False,False
+P21666,65.0,Male,2025-10-10,2025-10-12,Pulmonology,Pneumonia,Ceftriaxone,1000.0,2,Government scheme,Discharged,False,False,False
 P21612,37.0,Male,2025-09-01,2025-09-05,General Medicine,Anaemia,Ferrous sulfate,200.0,4,Self-pay,Discharged,False,False,False
 P21124,21.0,Male,2025-12-10,2025-12-12,General Medicine,Anaemia,Ferrous sulfate,200.0,2,Government scheme,Discharged,False,False,False
 P20874,29.0,Female,2025-07-23,2025-07-25,Pulmonology,Pneumonia,Azithromycin,500.0,2,Private insurance,Referred,False,False,False
@@ -240,7 +240,7 @@ P20316,44.0,Male,2025-05-15,2025-05-16,General Medicine,Type 2 diabetes,Glimepir
 P20108,63.0,Female,2025-10-27,2025-10-30,General Medicine,Malaria,Chloroquine,250.0,3,Private insurance,Discharged,False,False,False
 P21190,6.0,Male,2025-09-18,2025-09-19,Neurology,Migraine,Naproxen,250.0,1,Self-pay,Referred,False,False,False
 P20949,8.0,Female,2025-10-03,2025-10-10,General Medicine,Gastroenteritis,ORS,0.0,7,Private insurance,Discharged,False,False,False
-P21342,45.0,Female,2025-03-02,,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,8,Self-pay,Discharged,False,False,True
+P21342,45.0,Female,2025-03-02,,Pulmonology,Pneumonia,Azithromycin,500.0,8,Self-pay,Discharged,False,False,False
 P21371,72.0,Female,2025-08-25,2025-08-26,Cardiology,Coronary artery disease,Aspirin,75.0,1,Government scheme,Discharged,False,False,False
 P20929,35.0,Male,2025-05-19,2025-05-21,General Medicine,Typhoid,Azithromycin,500.0,2,Government scheme,Discharged,False,False,False
 P20503,69.0,Male,2025-07-22,2025-07-31,Pulmonology,Pneumonia,Ceftriaxone,1000.0,9,Private insurance,Discharged,False,False,False
@@ -317,7 +317,7 @@ P21797,82.0,Male,2025-08-20,2025-08-25,Nephrology,Chronic kidney disease,Furosem
 P20348,58.0,Female,2025-10-25,2025-10-27,General Medicine,Type 2 diabetes,Metformin,1000.0,2,Private insurance,Discharged,False,False,False
 P21451,2.0,Male,2025-06-07,2025-06-10,General Medicine,Typhoid,Azithromycin,500.0,3,Self-pay,Discharged,False,False,False
 P21378,57.0,Male,2025-04-21,2025-04-24,General Medicine,Type 2 diabetes,Metformin,1000.0,3,Government scheme,Discharged,False,False,False
-P20746,73.0,Female,2025-11-25,2025-11-29,Cardiology,Heart disease,Atorvastatin,40.0,4,Government scheme,Discharged,False,False,False
+P20746,73.0,Female,2025-11-25,2025-11-29,Cardiology,Coronary artery disease,Atorvastatin,40.0,4,Government scheme,Discharged,False,False,False
 P20599,49.0,Male,2025-10-04,2025-10-05,General Medicine,Gastroenteritis,ORS,0.0,1,Government scheme,Discharged,False,False,False
 P20832,24.0,Female,2025-05-28,2025-05-29,Neurology,Migraine,Naproxen,500.0,1,Private insurance,Discharged,False,False,False
 P21682,25.0,Male,2025-02-02,2025-02-04,Pulmonology,Asthma,Budesonide,0.2,2,Government scheme,Discharged,False,False,False
@@ -525,7 +525,7 @@ P21733,51.0,Male,2025-12-28,2025-12-30,General Medicine,Type 2 diabetes,Insulin 
 P20267,52.0,Female,2025-04-29,2025-05-03,General Medicine,Dengue,Paracetamol,650.0,4,Self-pay,Discharged,False,False,False
 P21778,47.0,Female,2025-09-11,2025-09-12,Pulmonology,Pneumonia,Amoxicillin,500.0,1,Government scheme,Discharged,False,False,False
 P20489,44.0,Female,2025-04-10,2025-04-15,General Medicine,Dengue,Paracetamol,500.0,5,Government scheme,Discharged,False,False,False
-P20654,52.0,Male,2025-06-26,2025-06-30,Cardiology,Heart disease,Clopidogrel,75.0,4,Private insurance,Transferred,False,False,False
+P20654,52.0,Male,2025-06-26,2025-06-30,Cardiology,Coronary artery disease,Clopidogrel,75.0,4,Private insurance,Transferred,False,False,False
 P20893,49.0,Female,2025-03-14,2025-03-15,Neurology,Migraine,Naproxen,500.0,1,Self-pay,Discharged,False,False,False
 P20187,23.0,Female,2025-07-12,2025-07-16,Pulmonology,Asthma,Salbutamol,2.0,4,Self-pay,Discharged,False,False,False
 P20426,64.0,Male,2025-12-28,2026-01-03,Pulmonology,Tuberculosis,Rifampicin,600.0,6,Government scheme,Discharged,False,False,False
@@ -543,7 +543,7 @@ P20023,59.0,Female,2025-05-08,2025-05-13,Pulmonology,Pneumonia,Ceftriaxone,1000.
 P20207,50.0,Male,2025-06-26,2025-06-28,General Medicine,Gastroenteritis,ORS,0.0,2,Private insurance,Discharged,False,False,False
 P21749,59.0,Male,2025-02-28,2025-03-07,Pulmonology,Tuberculosis,Isoniazid,300.0,7,Private insurance,Discharged,False,False,False
 P21932,28.0,Male,2025-11-01,2025-11-04,Pulmonology,Asthma,Montelukast,10.0,3,Self-pay,Discharged,False,False,False
-P21944,41.0,Male,2025-12-09,2025-12-22,Cardiology,Heart disease,Aspirin,75.0,13,Government scheme,Discharged,False,False,False
+P21944,41.0,Male,2025-12-09,2025-12-22,Cardiology,Coronary artery disease,Aspirin,75.0,13,Government scheme,Discharged,False,False,False
 P21415,22.0,Female,2025-10-22,2025-10-23,General Medicine,Gastroenteritis,Ondansetron,4.0,1,Self-pay,Discharged,False,False,False
 P20002,15.0,Female,2025-08-24,2025-08-25,General Medicine,Malaria,Chloroquine,250.0,1,Self-pay,Discharged,False,False,False
 P20999,45.0,Female,2025-06-20,2025-06-21,General Medicine,Hypertension,Amlodipine,10.0,1,Self-pay,Discharged,False,False,False
@@ -586,7 +586,7 @@ P21556,31.0,Male,2025-07-13,2025-07-15,General Medicine,Malaria,Chloroquine,250.
 P20565,38.0,Female,2025-07-03,2025-07-04,General Medicine,Anaemia,Folic acid,5.0,1,Government scheme,Discharged,False,False,False
 P20107,5.0,Male,2025-10-13,2025-10-15,General Medicine,Gastroenteritis,Ondansetron,4.0,2,Government scheme,Discharged,False,False,False
 P21632,48.0,Male,2025-01-29,2025-01-30,General Medicine,Type 2 diabetes,Metformin,1000.0,1,Private insurance,Discharged,False,False,False
-P21324,79.0,Male,2025-08-24,2025-08-29,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,5,Self-pay,Discharged,False,False,False
+P21324,79.0,Male,2025-08-24,2025-08-29,Pulmonology,Pneumonia,Azithromycin,500.0,5,Self-pay,Discharged,False,False,False
 P21512,53.0,Male,2025-10-06,2025-10-07,General Medicine,Type 2 diabetes,Insulin glargine,20.0,1,Private insurance,Discharged,False,False,False
 P20779,41.0,Female,2025-08-13,2025-08-18,Nephrology,Chronic kidney disease,Sodium bicarbonate,500.0,5,Government scheme,Discharged,False,False,False
 P20021,68.0,Male,2025-02-14,2025-02-17,General Medicine,Hypertension,Telmisartan,80.0,3,Self-pay,Discharged,False,False,False
@@ -623,7 +623,7 @@ P21799,51.0,Male,2025-06-15,2025-06-16,General Medicine,Anaemia,Folic acid,5.0,1
 P21330,57.0,Male,2025-07-05,2025-07-07,General Medicine,Type 2 diabetes,Glimepiride,1.0,2,Government scheme,Discharged,False,False,False
 P21044,62.0,Female,2025-12-20,2025-12-22,General Medicine,Type 2 diabetes,Metformin,500.0,2,Government scheme,Discharged,False,False,False
 P20412,32.0,Male,2025-12-21,2025-12-27,Orthopaedics,Fracture,Paracetamol,650.0,6,Self-pay,Discharged,False,False,False
-P21846,73.0,Male,2025-07-14,2025-07-17,Cardiology,Heart disease,Clopidogrel,75.0,3,Government scheme,Discharged,False,False,False
+P21846,73.0,Male,2025-07-14,2025-07-17,Cardiology,Coronary artery disease,Clopidogrel,75.0,3,Government scheme,Discharged,False,False,False
 P21567,50.0,Male,2025-10-26,2025-11-01,Nephrology,Chronic kidney disease,Furosemide,40.0,6,Government scheme,Discharged,False,False,False
 P21496,28.0,Male,2025-11-13,2025-11-16,General Medicine,Dengue,Paracetamol,650.0,3,Self-pay,Discharged,False,False,False
 P20098,68.0,Male,2025-05-26,2025-05-27,General Medicine,Hypertension,Amlodipine,5.0,1,Self-pay,Discharged,False,False,False
@@ -692,7 +692,7 @@ P20447,65.0,Male,2025-04-08,2025-04-13,Cardiology,Coronary artery disease,Atorva
 P21270,73.0,Male,2025-04-11,2025-04-13,General Medicine,Type 2 diabetes,Glimepiride,2.0,2,Government scheme,Discharged,False,False,False
 P21851,22.0,Male,2025-04-16,2025-04-28,Pulmonology,Tuberculosis,Isoniazid,300.0,12,Self-pay,Discharged,False,False,False
 P20390,45.0,Male,2025-11-12,2025-11-15,Pulmonology,Asthma,Budesonide,0.4,3,Self-pay,Discharged,False,False,False
-P20284,47.0,Female,2025-05-18,2025-05-25,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,7,Government scheme,Discharged,False,False,False
+P20284,47.0,Female,2025-05-18,2025-05-25,Pulmonology,Pneumonia,Azithromycin,500.0,7,Government scheme,Discharged,False,False,False
 P21508,74.0,Female,2025-04-25,2025-04-27,Pulmonology,Pneumonia,Ceftriaxone,1000.0,2,Self-pay,Discharged,False,False,False
 P20196,62.0,Female,2025-11-28,2025-12-04,Pulmonology,Pneumonia,Azithromycin,500.0,6,Government scheme,Discharged,False,False,False
 P21792,24.0,Female,2025-05-11,2025-05-13,General Medicine,Gastroenteritis,ORS,0.0,2,Government scheme,Discharged,False,False,False
@@ -724,7 +724,7 @@ P20562,50.0,Female,2025-01-27,2025-02-05,Nephrology,Chronic kidney disease,Furos
 P20583,54.0,Male,2025-07-22,2025-07-28,Orthopaedics,Fracture,Ibuprofen,400.0,6,Government scheme,Discharged,False,False,False
 P20811,49.0,Female,2025-07-28,2025-08-03,General Medicine,Typhoid,Azithromycin,500.0,6,Private insurance,Discharged,False,False,False
 P20254,34.0,Male,2025-05-01,2025-05-06,General Medicine,Type 2 diabetes,Metformin,1000.0,5,Government scheme,Discharged,False,False,False
-P21385,42.0,Male,2025-08-23,2025-09-06,Pulmonology,Community-acquired pneumonia,Ceftriaxone,1000.0,14,Self-pay,Discharged,False,False,False
+P21385,42.0,Male,2025-08-23,2025-09-06,Pulmonology,Pneumonia,Ceftriaxone,1000.0,14,Self-pay,Discharged,False,False,False
 P20165,11.0,Male,2025-04-27,2025-05-07,General Medicine,Dengue,Paracetamol,500.0,10,Government scheme,Discharged,False,False,False
 P21551,,Male,2025-05-08,2025-05-09,Neurology,Migraine,Naproxen,500.0,1,Government scheme,Discharged,False,False,False
 P20903,17.0,Female,2025-03-10,2025-03-12,General Medicine,Gastroenteritis,Ondansetron,4.0,2,Private insurance,Discharged,False,False,False
@@ -740,7 +740,7 @@ P21352,48.0,Male,2025-10-01,2025-10-07,Orthopaedics,Fracture,Paracetamol,650.0,6
 P21263,47.0,Male,2025-09-19,2025-09-27,Pulmonology,Tuberculosis,Isoniazid,300.0,8,Private insurance,Discharged,False,False,False
 P20710,29.0,Female,2025-04-30,2025-05-03,Neurology,Migraine,Naproxen,500.0,3,Government scheme,Discharged,False,False,False
 P21947,24.0,Male,2025-11-29,2025-11-30,General Medicine,Anaemia,Ferrous sulfate,200.0,1,Government scheme,Discharged,False,False,False
-P21688,49.0,Female,2025-11-24,2025-11-27,Cardiology,Heart disease,Aspirin,75.0,3,Government scheme,Discharged,False,False,False
+P21688,49.0,Female,2025-11-24,2025-11-27,Cardiology,Coronary artery disease,Aspirin,75.0,3,Government scheme,Discharged,False,False,False
 P20220,34.0,Female,2025-09-03,2025-09-04,General Medicine,Gastroenteritis,Ondansetron,4.0,1,Government scheme,Discharged,False,False,False
 P20135,55.0,Male,2025-03-01,2025-03-05,General Medicine,Hypertension,Amlodipine,10.0,4,Government scheme,Discharged,False,False,False
 P21536,34.0,Female,2025-03-01,2025-03-03,Neurology,Migraine,Naproxen,250.0,2,Government scheme,Discharged,False,False,False
@@ -775,7 +775,7 @@ P20303,40.0,Female,2025-11-10,2025-11-11,General Medicine,Gastroenteritis,Ondans
 P20219,77.0,Female,2025-08-14,2025-08-15,General Medicine,Hypertension,Telmisartan,80.0,1,Government scheme,Discharged,False,False,False
 P20646,40.0,Female,2025-12-05,2025-12-08,Orthopaedics,Fracture,Paracetamol,650.0,3,Government scheme,Discharged,False,False,False
 P20481,50.0,Female,2025-03-26,2025-03-29,General Medicine,Hypertension,Amlodipine,5.0,3,Private insurance,Discharged,False,False,False
-P20567,59.0,Female,2025-07-05,2025-07-14,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,9,Government scheme,Discharged,False,False,False
+P20567,59.0,Female,2025-07-05,2025-07-14,Pulmonology,Pneumonia,Azithromycin,500.0,9,Government scheme,Discharged,False,False,False
 P20549,48.0,Female,2025-07-31,2025-08-01,General Medicine,Hypertension,Telmisartan,40.0,1,Government scheme,Discharged,False,False,False
 P20001,24.0,Female,2025-03-03,2025-03-05,Pulmonology,Asthma,Salbutamol,4.0,2,Government scheme,Discharged,False,False,False
 P20789,28.0,Male,2025-01-01,2025-01-05,General Medicine,Malaria,Chloroquine,250.0,4,Self-pay,Discharged,False,False,False
@@ -820,7 +820,7 @@ P20962,47.0,Male,2025-04-13,2025-04-16,General Medicine,Hypertension,Telmisartan
 P21531,55.0,Male,2025-03-06,2025-03-15,Pulmonology,Pneumonia,Ceftriaxone,1000.0,9,Self-pay,Discharged,False,False,False
 P21348,50.0,Male,2025-10-09,2025-10-10,General Medicine,Hypertension,Telmisartan,40.0,1,Private insurance,Discharged,False,False,False
 P21201,6.0,Male,2025-09-15,2025-09-16,General Medicine,Gastroenteritis,ORS,0.0,1,Self-pay,Discharged,False,False,False
-P21217,28.0,Male,2025-10-04,2025-10-06,Pulmonology,Community-acquired pneumonia,Ceftriaxone,1000.0,2,Private insurance,Discharged,False,False,False
+P21217,28.0,Male,2025-10-04,2025-10-06,Pulmonology,Pneumonia,Ceftriaxone,1000.0,2,Private insurance,Discharged,False,False,False
 P20759,1.0,Male,2025-11-08,2025-11-09,General Medicine,Gastroenteritis,Ondansetron,4.0,1,Self-pay,Discharged,False,False,False
 P20718,64.0,Female,2025-11-14,2025-11-25,Orthopaedics,Fracture,Paracetamol,650.0,11,Government scheme,Discharged,False,False,False
 P20469,28.0,Male,2025-11-01,2025-11-06,General Medicine,Dengue,Paracetamol,500.0,5,Self-pay,Discharged,False,False,False
@@ -852,7 +852,7 @@ P20841,47.0,Female,2025-10-15,2025-10-16,General Medicine,Type 2 diabetes,Glimep
 P20722,1.0,Male,2025-06-24,2025-06-25,General Medicine,Gastroenteritis,Ondansetron,4.0,1,Self-pay,Discharged,False,False,False
 P21658,68.0,Female,2025-12-12,2025-12-14,Cardiology,Coronary artery disease,Clopidogrel,75.0,2,Private insurance,Discharged,False,False,False
 P20244,64.0,Female,2025-08-15,2025-08-20,General Medicine,Type 2 diabetes,Metformin,1000.0,5,Self-pay,Discharged,False,False,False
-P21629,41.0,Male,2025-04-28,,Pulmonology,Asthma,Budesonide,0.4,2,Self-pay,Discharged,False,False,True
+P21629,41.0,Male,2025-04-28,,Pulmonology,Asthma,Budesonide,0.4,2,Self-pay,Discharged,False,False,False
 P20580,32.0,Male,2025-10-11,2025-10-14,General Medicine,Anaemia,Folic acid,5.0,3,Self-pay,Discharged,False,False,False
 P21950,40.0,Male,2025-05-16,2025-05-19,General Medicine,Gastroenteritis,Ondansetron,4.0,3,Private insurance,Discharged,False,False,False
 P21872,47.0,Female,2025-08-15,2025-08-16,General Medicine,Hypertension,Amlodipine,5.0,1,Government scheme,Discharged,False,False,False
@@ -954,7 +954,7 @@ P20471,29.0,Male,2025-05-11,2025-05-12,Orthopaedics,Fracture,Paracetamol,650.0,1
 P20313,55.0,Male,2025-03-09,2025-03-14,General Medicine,Type 2 diabetes,Insulin glargine,10.0,5,Government scheme,Discharged,False,False,False
 P21355,37.0,Female,2025-03-28,2025-03-29,Neurology,Migraine,Sumatriptan,50.0,1,Private insurance,Discharged,False,False,False
 P21636,26.0,Male,2025-12-13,2025-12-21,General Medicine,Dengue,Paracetamol,650.0,8,Government scheme,Discharged,False,False,False
-P21899,29.0,Male,2025-10-06,,Pulmonology,Pneumonia,Azithromycin,500.0,1,Private insurance,Discharged,False,False,True
+P21899,29.0,Male,2025-10-06,,Pulmonology,Pneumonia,Azithromycin,500.0,1,Private insurance,Discharged,False,False,False
 P20327,8.0,Male,2025-02-22,2025-03-03,Orthopaedics,Fracture,Ibuprofen,,9,Self-pay,Discharged,False,True,False
 P20812,58.0,Female,2025-07-07,2025-07-08,General Medicine,Hypertension,Amlodipine,10.0,1,Self-pay,Discharged,False,False,False
 P20564,75.0,Male,2025-08-17,2025-08-19,General Medicine,Hypertension,Telmisartan,40.0,2,Government scheme,Discharged,False,False,False
@@ -1001,7 +1001,7 @@ P20856,1.0,Male,2025-05-19,2025-05-23,Neurology,Migraine,Sumatriptan,50.0,4,Gove
 P21554,55.0,Male,2025-11-06,2025-11-10,General Medicine,Type 2 diabetes,Glimepiride,2.0,4,Government scheme,Discharged,False,False,False
 P21585,24.0,Male,2025-01-26,2025-01-28,General Medicine,Dengue,Paracetamol,500.0,2,Government scheme,Discharged,False,False,False
 P21863,45.0,Female,2025-01-22,2025-01-27,General Medicine,Hypertension,Telmisartan,80.0,5,Government scheme,Discharged,False,False,False
-P21229,58.0,Female,2025-11-02,2025-11-04,Cardiology,Heart disease,Aspirin,75.0,2,Government scheme,Referred,False,False,False
+P21229,58.0,Female,2025-11-02,2025-11-04,Cardiology,Coronary artery disease,Aspirin,75.0,2,Government scheme,Referred,False,False,False
 P21611,22.0,Female,2025-09-29,2025-10-09,General Medicine,Typhoid,Azithromycin,500.0,10,Government scheme,Discharged,False,False,False
 P21153,58.0,Female,2025-07-21,2025-07-22,Cardiology,Coronary artery disease,Aspirin,75.0,1,Private insurance,Discharged,False,False,False
 P21692,51.0,Female,2025-10-13,2025-10-16,General Medicine,Type 2 diabetes,Insulin glargine,10.0,3,Government scheme,Discharged,False,False,False
@@ -1024,11 +1024,11 @@ P21836,62.0,Female,2025-04-24,2025-04-28,General Medicine,Hypertension,Amlodipin
 P20730,22.0,Female,2025-03-03,2025-03-04,Neurology,Migraine,Naproxen,500.0,1,Government scheme,Discharged,False,False,False
 P20820,68.0,Female,2025-01-15,2025-01-22,Orthopaedics,Fracture,Ibuprofen,400.0,7,Private insurance,Discharged,False,False,False
 P21940,36.0,Male,2025-11-09,2025-11-18,Orthopaedics,Fracture,Paracetamol,650.0,9,Self-pay,Discharged,False,False,False
-P20542,55.0,Male,2025-08-20,2025-08-25,Cardiology,Heart disease,Aspirin,75.0,5,Government scheme,Discharged,False,False,False
+P20542,55.0,Male,2025-08-20,2025-08-25,Cardiology,Coronary artery disease,Aspirin,75.0,5,Government scheme,Discharged,False,False,False
 P21145,53.0,Male,2025-01-30,2025-02-02,Pulmonology,Asthma,Salbutamol,2.0,3,Government scheme,Discharged,False,False,False
 P20525,16.0,Female,2025-04-04,2025-04-11,Orthopaedics,Fracture,Ibuprofen,400.0,7,Self-pay,Discharged,False,False,False
 P21728,37.0,Female,2025-09-14,2025-09-20,Pulmonology,Pneumonia,Amoxicillin,500.0,6,Government scheme,Discharged,False,False,False
-P21738,57.0,Female,2025-01-23,2025-01-28,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,5,Self-pay,Discharged,False,False,False
+P21738,57.0,Female,2025-01-23,2025-01-28,Pulmonology,Pneumonia,Azithromycin,500.0,5,Self-pay,Discharged,False,False,False
 P20650,37.0,Male,2025-09-23,2025-09-29,General Medicine,Type 2 diabetes,Glimepiride,1.0,6,Government scheme,Discharged,False,False,False
 P21676,60.0,Male,2025-10-04,2025-10-14,Pulmonology,Pneumonia,Azithromycin,500.0,10,Self-pay,Referred,False,False,False
 P21193,34.0,Male,2025-02-24,2025-02-25,General Medicine,Hypertension,Amlodipine,10.0,1,Self-pay,Referred,False,False,False
@@ -1048,7 +1048,7 @@ P20505,57.0,Male,2025-08-02,2025-08-12,Nephrology,Chronic kidney disease,Sodium 
 P20983,56.0,Female,2025-12-30,2026-01-01,General Medicine,Type 2 diabetes,Glimepiride,1.0,2,Government scheme,Discharged,False,False,False
 P21816,54.0,Female,2025-08-09,2025-08-19,General Medicine,Dengue,Paracetamol,650.0,10,Private insurance,Discharged,False,False,False
 P20941,27.0,Female,2025-04-07,2025-04-13,Orthopaedics,Fracture,Ibuprofen,400.0,6,Private insurance,Discharged,False,False,False
-P21393,58.0,Male,2025-09-30,2025-10-04,Cardiology,Heart disease,Aspirin,75.0,4,Government scheme,Discharged,False,False,False
+P21393,58.0,Male,2025-09-30,2025-10-04,Cardiology,Coronary artery disease,Aspirin,75.0,4,Government scheme,Discharged,False,False,False
 P20775,40.0,Male,2025-05-11,2025-05-12,General Medicine,Hypertension,Amlodipine,10.0,1,Government scheme,Discharged,False,False,False
 P20319,76.0,Female,2025-04-24,2025-04-25,General Medicine,Hypertension,Amlodipine,5.0,1,Private insurance,Discharged,False,False,False
 P21713,25.0,Male,2025-02-01,2025-02-02,General Medicine,Typhoid,Azithromycin,500.0,1,Private insurance,Discharged,False,False,False
@@ -1057,9 +1057,9 @@ P20715,65.0,Male,2025-04-04,2025-04-08,Pulmonology,Pneumonia,Ceftriaxone,1000.0,
 P21152,19.0,Male,2025-02-05,2025-02-10,General Medicine,Typhoid,Ceftriaxone,1000.0,5,Self-pay,Discharged,False,False,False
 P21827,65.0,Female,2025-08-16,2025-08-28,Cardiology,Coronary artery disease,Clopidogrel,75.0,12,Government scheme,Discharged,False,False,False
 P21286,63.0,Male,2025-06-05,2025-06-09,Cardiology,Coronary artery disease,Clopidogrel,75.0,4,Self-pay,Discharged,False,False,False
-P20679,28.0,Female,2025-10-18,2025-10-21,Pulmonology,Community-acquired pneumonia,Ceftriaxone,1000.0,3,Government scheme,Discharged,False,False,False
+P20679,28.0,Female,2025-10-18,2025-10-21,Pulmonology,Pneumonia,Ceftriaxone,1000.0,3,Government scheme,Discharged,False,False,False
 P21689,19.0,Female,2025-05-21,2025-05-22,General Medicine,Anaemia,Ferrous sulfate,200.0,1,Self-pay,Referred,False,False,False
-P21727,62.0,Male,2025-01-30,2025-02-04,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,5,Government scheme,Discharged,False,False,False
+P21727,62.0,Male,2025-01-30,2025-02-04,Pulmonology,Pneumonia,Azithromycin,500.0,5,Government scheme,Discharged,False,False,False
 P20041,10.0,Male,2025-02-11,2025-02-14,General Medicine,Anaemia,Ferrous sulfate,200.0,3,Private insurance,Discharged,False,False,False
 P21403,7.0,Male,2025-09-09,2025-09-13,Pulmonology,Pneumonia,Amoxicillin,500.0,4,Self-pay,Referred,False,False,False
 P21227,43.0,Male,2025-04-17,2025-04-21,General Medicine,Anaemia,Folic acid,5.0,4,Private insurance,Discharged,False,False,False
@@ -1068,7 +1068,7 @@ P20637,40.0,Female,2025-06-02,2025-06-05,General Medicine,Dengue,Paracetamol,650
 P21883,42.0,Male,2025-07-13,2025-07-14,General Medicine,Hypertension,Telmisartan,80.0,1,Government scheme,Discharged,False,False,False
 P20193,52.0,Male,2025-11-08,2025-11-12,Pulmonology,Pneumonia,Azithromycin,500.0,4,Self-pay,Discharged,False,False,False
 P21441,40.0,Female,2025-11-20,2025-11-22,Orthopaedics,Fracture,Ibuprofen,400.0,2,Government scheme,Discharged,False,False,False
-P21625,71.0,Male,2025-02-25,2025-02-28,Cardiology,Heart disease,Aspirin,75.0,3,Government scheme,Discharged,False,False,False
+P21625,71.0,Male,2025-02-25,2025-02-28,Cardiology,Coronary artery disease,Aspirin,75.0,3,Government scheme,Discharged,False,False,False
 P21416,37.0,Male,2025-05-01,2025-05-02,General Medicine,Anaemia,Folic acid,5.0,1,Government scheme,Discharged,False,False,False
 P21130,24.0,Male,2025-03-20,2025-03-24,General Medicine,Dengue,Paracetamol,500.0,4,Government scheme,Discharged,False,False,False
 P20541,44.0,Male,2025-09-13,2025-09-14,General Medicine,Hypertension,Amlodipine,5.0,1,Government scheme,Discharged,False,False,False
@@ -1103,7 +1103,7 @@ P20490,64.0,Male,2025-10-09,2025-10-15,General Medicine,Type 2 diabetes,Metformi
 P20558,52.0,Female,2025-04-26,2025-04-28,Neurology,Migraine,Sumatriptan,50.0,2,Private insurance,Discharged,False,False,False
 P20048,28.0,Female,2025-02-24,2025-02-25,Neurology,Migraine,Sumatriptan,50.0,1,Government scheme,Discharged,False,False,False
 P21785,21.0,Male,2025-05-12,2025-05-13,Neurology,Migraine,Sumatriptan,50.0,1,Private insurance,Discharged,False,False,False
-P20612,59.0,Male,2025-05-16,2025-05-24,Cardiology,Heart disease,Aspirin,75.0,8,Self-pay,Discharged,False,False,False
+P20612,59.0,Male,2025-05-16,2025-05-24,Cardiology,Coronary artery disease,Aspirin,75.0,8,Self-pay,Discharged,False,False,False
 P21363,60.0,Male,2025-02-28,2025-03-13,Nephrology,Chronic kidney disease,Sodium bicarbonate,500.0,13,Government scheme,Discharged,False,False,False
 P21936,50.0,Male,2025-12-22,2025-12-26,General Medicine,Type 2 diabetes,Insulin glargine,20.0,4,Private insurance,Discharged,False,False,False
 P20560,52.0,Female,2025-05-30,2025-06-10,Cardiology,Coronary artery disease,Atorvastatin,40.0,11,Government scheme,Discharged,False,False,False
@@ -1167,7 +1167,7 @@ P21938,32.0,Female,2025-03-06,2025-03-08,General Medicine,Type 2 diabetes,Metfor
 P20925,40.0,Female,2025-01-07,2025-01-13,Pulmonology,Asthma,Salbutamol,4.0,6,Self-pay,Referred,False,False,False
 P21329,39.0,Male,2025-09-25,2025-09-26,General Medicine,Malaria,Artesunate,50.0,1,Government scheme,Discharged,False,False,False
 P21480,44.0,Male,2025-05-24,2025-05-26,General Medicine,Hypertension,Amlodipine,10.0,2,Government scheme,Discharged,False,False,False
-P20530,64.0,Male,2025-11-23,2025-12-03,Cardiology,Heart disease,Atorvastatin,20.0,10,Self-pay,Discharged,False,False,False
+P20530,64.0,Male,2025-11-23,2025-12-03,Cardiology,Coronary artery disease,Atorvastatin,20.0,10,Self-pay,Discharged,False,False,False
 P21596,35.0,Female,2025-11-05,2025-11-06,General Medicine,Gastroenteritis,Ondansetron,4.0,1,Self-pay,Discharged,False,False,False
 P20765,61.0,Male,2025-02-27,2025-02-28,Orthopaedics,Fracture,Paracetamol,650.0,1,Government scheme,Discharged,False,False,False
 P21389,7.0,Female,2025-01-17,2025-01-21,General Medicine,Typhoid,Ceftriaxone,1000.0,4,Government scheme,Discharged,False,False,False
@@ -1235,7 +1235,7 @@ P21040,65.0,Male,2025-05-10,2025-05-11,General Medicine,Hypertension,Amlodipine,
 P21442,34.0,Male,2025-01-07,2025-01-08,General Medicine,Type 2 diabetes,Insulin glargine,10.0,1,Private insurance,Discharged,False,False,False
 P20143,83.0,Male,2025-06-16,2025-06-19,General Medicine,Type 2 diabetes,Metformin,1000.0,3,Self-pay,Discharged,False,False,False
 P21569,48.0,Female,2025-03-01,2025-03-02,General Medicine,Malaria,Artesunate,50.0,1,Self-pay,Discharged,False,False,False
-P20716,41.0,Male,2025-08-29,2025-09-02,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,4,Self-pay,Discharged,False,False,False
+P20716,41.0,Male,2025-08-29,2025-09-02,Pulmonology,Pneumonia,Azithromycin,500.0,4,Self-pay,Discharged,False,False,False
 P21208,33.0,Male,2025-07-23,2025-07-25,Pulmonology,Pneumonia,Amoxicillin,500.0,2,Government scheme,Discharged,False,False,False
 P21266,68.0,Female,2025-01-30,2025-02-10,Nephrology,Chronic kidney disease,Furosemide,40.0,11,Self-pay,Discharged,False,False,False
 P21475,43.0,Male,2025-08-31,2025-09-01,General Medicine,Type 2 diabetes,Glimepiride,2.0,1,Self-pay,Transferred,False,False,False
@@ -1387,7 +1387,7 @@ P21660,34.0,Female,2025-06-05,2025-06-08,Pulmonology,Asthma,Budesonide,0.2,3,Sel
 P20536,22.0,Female,2025-06-13,2025-06-14,General Medicine,Gastroenteritis,ORS,0.0,1,Government scheme,Transferred,False,False,False
 P21007,43.0,Female,2025-11-09,2025-11-14,Pulmonology,Tuberculosis,Isoniazid,300.0,5,Private insurance,Discharged,False,False,False
 P21761,26.0,Female,2025-12-16,2025-12-18,General Medicine,Type 2 diabetes,Glimepiride,1.0,2,Unknown,Transferred,False,False,False
-P21659,62.0,Female,2025-07-15,2025-07-16,Pulmonology,Community-acquired pneumonia,Azithromycin,500.0,1,Self-pay,Discharged,False,False,False
+P21659,62.0,Female,2025-07-15,2025-07-16,Pulmonology,Pneumonia,Azithromycin,500.0,1,Self-pay,Discharged,False,False,False
 P20318,62.0,Female,2025-09-21,2025-10-01,Pulmonology,Pneumonia,Amoxicillin,500.0,10,Government scheme,Discharged,False,False,False
 P21533,40.0,Male,2025-07-05,2025-07-14,Orthopaedics,Fracture,Paracetamol,650.0,9,Self-pay,Discharged,False,False,False
 P20972,41.0,Male,2025-05-15,2025-05-17,General Medicine,Hypertension,Telmisartan,80.0,2,Private insurance,Discharged,False,False,False
@@ -1427,11 +1427,11 @@ P20839,34.0,Male,2025-09-21,2025-09-28,General Medicine,Dengue,Paracetamol,500.0
 P21529,8.0,Female,2025-01-17,2025-01-18,General Medicine,Gastroenteritis,Ondansetron,4.0,1,Self-pay,Transferred,False,False,False
 P20091,57.0,Female,2025-12-11,2025-12-15,Cardiology,Coronary artery disease,Clopidogrel,75.0,4,Self-pay,Discharged,False,False,False
 P21650,46.0,Female,2025-10-23,2025-10-26,General Medicine,Malaria,Chloroquine,250.0,3,Government scheme,Discharged,False,False,False
-P20016,71.0,Female,2025-02-17,2025-02-18,Pulmonology,Community-acquired pneumonia,Ceftriaxone,1000.0,1,Government scheme,Discharged,False,False,False
+P20016,71.0,Female,2025-02-17,2025-02-18,Pulmonology,Pneumonia,Ceftriaxone,1000.0,1,Government scheme,Discharged,False,False,False
 P21467,1.0,Female,2025-04-25,2025-04-27,General Medicine,Gastroenteritis,ORS,0.0,2,Private insurance,Discharged,False,False,False
 P21429,69.0,Female,2025-11-03,2025-11-09,General Medicine,Type 2 diabetes,Glimepiride,1.0,6,Private insurance,Discharged,False,False,False
 P21563,77.0,Male,2025-01-10,2025-01-11,Pulmonology,Pneumonia,Amoxicillin,500.0,1,Government scheme,Discharged,False,False,False
-P21071,38.0,Male,2025-02-10,,Neurology,Migraine,Sumatriptan,50.0,1,Government scheme,Discharged,False,False,True
+P21071,38.0,Male,2025-02-10,,Neurology,Migraine,Sumatriptan,50.0,1,Government scheme,Discharged,False,False,False
 P20157,20.0,Female,2025-05-01,2025-05-03,Neurology,Migraine,Naproxen,250.0,2,Self-pay,Discharged,False,False,False
 P21644,13.0,Male,2025-09-26,2025-09-28,General Medicine,Gastroenteritis,Ondansetron,4.0,2,Private insurance,Discharged,False,False,False
 P21374,55.0,Male,2025-05-31,2025-06-03,General Medicine,Type 2 diabetes,Metformin,1000.0,3,Self-pay,Discharged,False,False,False
@@ -1470,7 +1470,7 @@ P21369,39.0,Male,2025-07-16,2025-07-19,Pulmonology,Asthma,Salbutamol,4.0,3,Gover
 P21706,83.0,Male,2025-03-25,2025-03-26,General Medicine,Anaemia,Folic acid,5.0,1,Self-pay,Discharged,False,False,False
 P20160,29.0,Female,2025-03-21,2025-03-23,General Medicine,Type 2 diabetes,Insulin glargine,20.0,2,Government scheme,Discharged,False,False,False
 P21815,33.0,Male,2025-10-18,2025-10-23,General Medicine,Type 2 diabetes,Glimepiride,2.0,5,Private insurance,Discharged,False,False,False
-P21169,92.0,Male,2025-12-16,2025-12-17,Pulmonology,Community-acquired pneumonia,Amoxicillin,500.0,1,Private insurance,Discharged,False,False,False
+P21169,92.0,Male,2025-12-16,2025-12-17,Pulmonology,Pneumonia,Amoxicillin,500.0,1,Private insurance,Discharged,False,False,False
 P21102,38.0,Female,2025-06-27,2025-06-30,General Medicine,Type 2 diabetes,Glimepiride,2.0,3,Private insurance,Discharged,False,False,False
 P20474,33.0,Male,2025-02-21,2025-02-23,Pulmonology,Pneumonia,Azithromycin,500.0,2,Government scheme,Discharged,False,False,False
 P21281,68.0,Female,2025-11-08,2025-11-13,Nephrology,Chronic kidney disease,Sodium bicarbonate,500.0,5,Self-pay,Discharged,False,False,False
@@ -1508,7 +1508,7 @@ P20750,41.0,Male,2025-08-03,2025-08-06,General Medicine,Gastroenteritis,ORS,0.0,
 P21595,69.0,Male,2025-10-07,2025-10-08,Cardiology,Coronary artery disease,Clopidogrel,75.0,1,Government scheme,Discharged,False,False,False
 P21010,66.0,Male,2025-06-26,2025-06-29,General Medicine,Type 2 diabetes,Metformin,1000.0,3,Self-pay,Discharged,False,False,False
 P20873,36.0,Female,2025-12-08,2025-12-09,Pulmonology,Asthma,Salbutamol,2.0,1,Self-pay,Discharged,False,False,False
-P20713,66.0,Male,2025-05-05,2025-05-08,Cardiology,Heart disease,Atorvastatin,40.0,3,Government scheme,Discharged,False,False,False
+P20713,66.0,Male,2025-05-05,2025-05-08,Cardiology,Coronary artery disease,Atorvastatin,40.0,3,Government scheme,Discharged,False,False,False
 P20371,13.0,Male,2025-03-10,2025-03-11,General Medicine,Anaemia,Folic acid,5.0,1,Private insurance,Discharged,False,False,False
 P20397,58.0,Female,2025-05-16,2025-05-17,General Medicine,Hypertension,Telmisartan,80.0,1,Self-pay,Discharged,False,False,False
 P21623,51.0,Female,2025-06-12,2025-06-13,Orthopaedics,Fracture,Paracetamol,650.0,1,Self-pay,Discharged,False,False,False
@@ -1522,7 +1522,7 @@ P21762,71.0,Female,2025-01-18,2025-01-21,General Medicine,Gastroenteritis,Ondans
 P21199,30.0,Male,2025-02-25,2025-02-28,General Medicine,Typhoid,Ceftriaxone,1000.0,3,Government scheme,Discharged,False,False,False
 P20122,26.0,Male,2025-02-27,2025-02-28,Pulmonology,Asthma,Budesonide,,1,Government scheme,Discharged,False,True,False
 P20009,44.0,Female,2025-02-15,2025-02-26,General Medicine,Malaria,Artesunate,50.0,11,Self-pay,Discharged,False,False,False
-P21822,70.0,Male,2025-11-25,2025-12-08,Cardiology,Heart disease,Atorvastatin,40.0,13,Self-pay,Discharged,False,False,False
+P21822,70.0,Male,2025-11-25,2025-12-08,Cardiology,Coronary artery disease,Atorvastatin,40.0,13,Self-pay,Discharged,False,False,False
 P20804,22.0,Female,2025-09-03,2025-09-04,General Medicine,Gastroenteritis,Ondansetron,4.0,1,Self-pay,Discharged,False,False,False
 P21125,59.0,Female,2025-02-28,2025-03-02,Cardiology,Coronary artery disease,Atorvastatin,40.0,2,Self-pay,Discharged,False,False,False
 P20231,41.0,Female,2025-03-29,2025-04-05,General Medicine,Malaria,Artesunate,100.0,7,Government scheme,Discharged,False,False,False
@@ -1846,7 +1846,7 @@ P20918,47.0,Female,2025-12-17,2025-12-21,Pulmonology,Asthma,Salbutamol,4.0,4,Sel
 P20745,40.0,Male,2025-06-29,2025-07-05,Pulmonology,Pneumonia,Azithromycin,500.0,6,Private insurance,Referred,False,False,False
 P20901,23.0,Male,2025-03-30,2025-03-31,General Medicine,Typhoid,Ceftriaxone,1000.0,1,Government scheme,Discharged,False,False,False
 P21483,54.0,Female,2025-12-04,2025-12-06,Cardiology,Coronary artery disease,Aspirin,75.0,2,Private insurance,Discharged,False,False,False
-P21898,32.0,Female,2025-01-16,2025-01-18,Cardiology,Heart disease,Aspirin,75.0,2,Self-pay,Referred,False,False,False
+P21898,32.0,Female,2025-01-16,2025-01-18,Cardiology,Coronary artery disease,Aspirin,75.0,2,Self-pay,Referred,False,False,False
 P20677,27.0,Male,2025-03-29,2025-04-01,General Medicine,Anaemia,Ferrous sulfate,200.0,3,Government scheme,Referred,False,False,False
 P20638,44.0,Female,2025-05-03,2025-05-10,General Medicine,Type 2 diabetes,Metformin,1000.0,7,Self-pay,Discharged,False,False,False
 P20044,24.0,Male,2025-06-25,2025-07-03,General Medicine,Malaria,Artesunate,50.0,8,Private insurance,Discharged,False,False,False
@@ -1897,7 +1897,7 @@ P20835,27.0,Female,2025-05-24,2025-05-25,Pulmonology,Asthma,Salbutamol,4.0,1,Gov
 P21515,51.0,Male,2025-11-23,2025-11-25,General Medicine,Hypertension,Telmisartan,40.0,2,Self-pay,Discharged,False,False,False
 P21803,45.0,Male,2025-09-21,2025-09-25,General Medicine,Type 2 diabetes,Glimepiride,1.0,4,Self-pay,Referred,False,False,False
 P20190,28.0,Male,2025-12-23,2025-12-27,General Medicine,Anaemia,Folic acid,5.0,4,Government scheme,Discharged,False,False,False
-P21694,77.0,Male,2025-04-30,2025-05-10,Pulmonology,Community-acquired pneumonia,Amoxicillin,500.0,10,Private insurance,Discharged,False,False,False
+P21694,77.0,Male,2025-04-30,2025-05-10,Pulmonology,Pneumonia,Amoxicillin,500.0,10,Private insurance,Discharged,False,False,False
 P21645,65.0,Male,2025-09-24,2025-09-25,Cardiology,Coronary artery disease,Aspirin,75.0,1,Self-pay,Discharged,False,False,False
 P20364,15.0,Male,2025-06-18,2025-06-26,Orthopaedics,Fracture,Paracetamol,650.0,8,Self-pay,Discharged,False,False,False
 P20868,11.0,Female,2025-09-24,2025-09-26,General Medicine,Dengue,Paracetamol,500.0,2,Self-pay,Referred,False,False,False
@@ -1917,7 +1917,7 @@ P21897,1.0,Female,2025-06-01,2025-06-03,General Medicine,Dengue,Paracetamol,500.
 P20676,69.0,Male,2025-09-29,2025-10-10,Cardiology,Coronary artery disease,Clopidogrel,75.0,11,Private insurance,Discharged,False,False,False
 P21134,64.0,Female,2025-10-05,2025-10-06,General Medicine,Type 2 diabetes,Insulin glargine,10.0,1,Self-pay,Discharged,False,False,False
 P20900,52.0,Female,2025-03-01,2025-03-09,General Medicine,Type 2 diabetes,Insulin glargine,20.0,8,Private insurance,Discharged,False,False,False
-P20768,28.0,Male,2025-04-03,2025-04-06,Pulmonology,Community-acquired pneumonia,Amoxicillin,500.0,3,Self-pay,Transferred,False,False,False
+P20768,28.0,Male,2025-04-03,2025-04-06,Pulmonology,Pneumonia,Amoxicillin,500.0,3,Self-pay,Transferred,False,False,False
 P21850,48.0,Male,2025-08-25,2025-09-01,General Medicine,Malaria,Artesunate,100.0,7,Self-pay,Discharged,False,False,False
 P20005,21.0,Female,2025-02-28,2025-03-09,Orthopaedics,Fracture,Paracetamol,650.0,9,Self-pay,Discharged,False,False,False
 P20974,58.0,Female,2025-05-09,2025-05-10,General Medicine,Malaria,Artesunate,50.0,1,Government scheme,Discharged,False,False,False
